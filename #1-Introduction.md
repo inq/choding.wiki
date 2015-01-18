@@ -18,7 +18,7 @@
 
 ### Memory System 
 
-* ALU (Arithmetic Logic Unit) : 실제로 계산을 하는 영역
+* ALU (Arithmetic Logic Unit) : 실제로 계산을 하는 장치
 * Register : 계산을 수행하기 위한 작은 저장장치. 예를 들어 1 + 2를 계산하기 위해서는 1과 2를 레지스터에 넣은 뒤 ALU가 계산을 수행하고 나서 다시 레지스터에 결과를 넣게 된다.
 * Cache Memory : Register와 RAM의 속도 차이를 극복하기 위한 중간 저장 장치. 자주 쓰는 내용을 여기에 기록한다.
 * RAM (Random Access Memory) : 우리가 만든 프로그램과 변수, 상수들은 모두 이 곳에 저장된다.
