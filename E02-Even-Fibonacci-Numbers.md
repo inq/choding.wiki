@@ -98,6 +98,19 @@ def even_sum(list: List[Int]): Int = {
 }
 ```
 
+참고로 나머지 연산자가 있다. %이다.
+
+
+```scala
+def even_sum(list: List[Int]): Int = {
+  list match {
+    case head :: tail if head % 2 == 0 => head + even_sum(tail)
+    case head :: tail                  => even_sum(tail)
+    case Nil                           => 0
+  }
+}
+```
+
 ##### main
 
 ```scala 
