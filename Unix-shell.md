@@ -59,10 +59,13 @@ $ cd Dow[TAB]
 ### 디렉토리 표기 규칙
 
  * 별다른 지시가 없으면 현재 디렉토리를 기준으로 한다. 
+
    ex) 현재 디렉토리가 /Users/q 인 경우 cd Downloads 를 수행하면 /Users/q/Downloads 로 이동한다.
  * .. 는 상위 디렉토리를 의미한다.
+
    ex) 현재 디렉토리가 /Users/q/Downloads 인 경우 cd .. 를 수행하면 /Users/q 로 이동한다.
  * ~ 는 홈 디렉토리를 의미한다. Mac OS X의 경우 /Users/[사용자 이름] 이 된다.
+
    ex) 현재 디렉토리와 상관없이 cd ~ 를 수행하면 /Users/q 로, cd ~/Downloads 를 수행하면 /Users/q/Downloads 로 이동한다.
  * 첫 글자가 /라면 root 디렉토리를 의미한다. 즉 cd /Users/q/Downloads 와 cd ~/Downloads 는 같은 결과를 준다.
  * . 는 현재 디렉토리를 의미한다. 즉 생략 가능하다. 예를 들어 cd Downloads 와 cd ./Downloads 는 같은 결과를 준다. 
